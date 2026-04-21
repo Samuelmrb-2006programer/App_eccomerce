@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handami Dental | Producto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/pages.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <a href="index.html" class="nav-brand">Handami Dental</a>
+            <div class="nav-links">
+                <a href="acerca.html">Acerca de</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="#">Servicios</a>
+                <a href="registrarse.html">Iniciar Sesión</a>
+                <a href="carrito.html" class="cart-link">
+                    Carrito
+                    <span class="cart-count" id="cart-count-badge">0</span>
+                </a>
+            </div>
+        </nav>
+
+        <main>
+            <!-- Contenedor del producto individual (Renderizado vía JS) -->
+            <div id="product-detail-container" class="product-detail-section">
+                
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 Handami Dental. Salud que rompe barreras.</p>
+        </footer>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toast-container"></div>
+
+    <!-- JS -->
+    <script src="../js/products.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
